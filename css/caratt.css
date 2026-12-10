@@ -1,0 +1,64 @@
+.hero--caratt .bolla--quadrato { left: calc(471 * var(--s)); top: calc(190 * var(--s)); }
+.hero--caratt .bolla--pillola  { left: calc(-70 * var(--s)); top: calc(519 * var(--s)); }
+.hero--caratt .bolla--cerchio  { left: calc(877 * var(--s)); top: calc(495 * var(--s)); }
+
+.anatomia {
+  padding-top: max(24px, calc(20 * var(--s)));
+  padding-bottom: max(48px, calc(68 * var(--s)));
+}
+.anatomia .titolo {
+  margin-bottom: max(18px, calc(36 * var(--s)));
+}
+.anatomia p,
+.anatomia li {
+  max-width: calc(1050 * var(--s-testo));
+  font-size: max(16px, calc(22 * var(--f)));
+  line-height: 1.25;
+}
+.anatomia ul {
+  margin-top: max(28px, calc(55 * var(--s)));
+  padding-left: 1.6em;
+}
+.anatomia li + li {
+  margin-top: max(18px, calc(27 * var(--s)));
+}
+
+.fascia-utilizzi {
+  background-color: var(--rosa);
+  padding: max(36px, calc(75 * var(--s))) 0 max(44px, calc(95 * var(--s)));
+}
+.fascia-utilizzi .titolo {
+  max-width: calc(700 * var(--s-testo));
+  line-height: 1;
+}
+
+.utilizzi {
+  padding-top: max(40px, calc(70 * var(--s)));
+}
+.utilizzi p {
+  max-width: calc(1000 * var(--s-testo));
+  line-height: 1.25;
+}
+.utilizzi p + p {
+  margin-top: max(28px, calc(55 * var(--s)));
+}
+
+.specimen {
+  text-align: center;
+  color: var(--accento);
+  padding: max(56px, calc(85 * var(--s))) 0 max(40px, calc(40 * var(--s)));
+  font-size: max(18px, calc(48 * var(--f)));
+  line-height: 1.83;
+  overflow-wrap: anywhere;
+}
+.specimen-nome {
+  font-size: max(26px, calc(52 * var(--f)));
+  margin-bottom: max(28px, calc(70 * var(--s)));
+}
+.specimen-numeri {
+  font-weight: 600;
+}
+
+@media (max-width: 759px) {
+  .hero--caratt .bolla--cerchio { left: calc(880 * var(--s)); }
+}

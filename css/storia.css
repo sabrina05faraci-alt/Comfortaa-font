@@ -1,0 +1,62 @@
+.hero--storia .bolla--quadrato { left: calc(-44 * var(--s)); top: calc(64 * var(--s)); }
+.hero--storia .bolla--pillola  { left: calc(700 * var(--s)); top: calc(51 * var(--s)); }
+.hero--storia .bolla--cerchio  { left: calc(138 * var(--s)); top: calc(542 * var(--s)); }
+
+.citazione {
+  text-align: center;
+  max-width: calc(830 * var(--s-testo));
+  margin: max(40px, calc(155 * var(--s))) auto max(56px, calc(272 * var(--s)));
+  line-height: 1.25;
+}
+.storia-box {
+  background-color: var(--rosa);
+  padding: max(24px, calc(28 * var(--s))) max(22px, calc(49 * var(--s))) max(40px, calc(150 * var(--s)));
+}
+.storia-box .titolo {
+  max-width: calc(1150 * var(--s-testo));
+  margin-bottom: max(28px, calc(66 * var(--s)));
+}
+
+.tappa {
+  max-width: calc(1030 * var(--s-testo));
+  font-size: max(16px, calc(22 * var(--f)));
+  line-height: 1.36;
+}
+.tappa + .tappa {
+  margin-top: max(24px, calc(50 * var(--s)));
+}
+.tappa h3 {
+  font-size: inherit;
+  font-weight: 700;
+}
+
+.fascia-rosa {
+  background-color: var(--rosa);
+  padding: max(40px, calc(100 * var(--s))) 0 max(48px, calc(85 * var(--s)));
+}
+.storia-crescita {
+  margin-top: max(48px, calc(100 * var(--s)));
+}
+.storia-crescita .titolo {
+  margin-bottom: max(28px, calc(60 * var(--s)));
+}
+.card--bianca {
+  background-color: var(--bianco);
+  box-shadow: 0 4px 4px rgba(174, 99, 99, 0.55);
+}
+.card--bianca h3 {
+  font-size: var(--t-titolo);
+  font-weight: 400;
+  line-height: 1.2;
+  margin-bottom: max(18px, calc(40 * var(--s)));
+}
+.card--bianca p {
+  max-width: calc(800 * var(--s-testo));
+  font-size: max(15px, calc(19 * var(--f)));
+  line-height: 1.3;
+  margin-bottom: 24px;
+}
+
+@media (max-width: 759px) {
+  .hero--storia .bolla--pillola { left: calc(820 * var(--s)); }
+}
